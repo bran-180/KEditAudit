@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kedit-audit"
-version = "0.0.0"
+version = "0.1.0b1"
 description = "Audit-first evidence artifacts for language-model knowledge editing"
 readme = "README.md"
 requires-python = ">=3.11"

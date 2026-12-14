@@ -79,6 +79,7 @@ See:
 - [Causal-tracing primitives](docs/CAUSAL_TRACING.md)
 - [Implemented metric definitions](docs/METRICS.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Release-candidate reproduction](docs/BETA.md)
 - [Review of the Gemini draft](docs/GEMINI_REVIEW.md)
 - [Codex for OSS application draft](docs/OSS_APPLICATION_DRAFT.md)
 - [Name, license, and citation decision](docs/NAME_AND_CITATION.md)

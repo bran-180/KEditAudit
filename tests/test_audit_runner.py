@@ -137,7 +137,7 @@ def test_naive_clock_failure_still_preserves_a_failure_manifest(tmp_path: Path) 
             initial_manifest=_running_manifest(),
             output_directory=tmp_path,
             operation=lambda: "completed-evaluation",
-            clock=lambda: datetime(2026, 8, 29, 1, 2, 5),  # noqa: DTZ001
+            clock=lambda: datetime(2026, 8, 29, 1, 2, 5),  # Deliberately naive clock.
         )
 
     assert isinstance(raised.value.__cause__, AuditRunnerValidationError)

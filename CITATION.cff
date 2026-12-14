@@ -4,7 +4,7 @@ message: >-
   using this metadata. A DOI will be added after the first archived release.
 title: KEditAudit
 type: software
-version: 0.0.0
+version: 0.1.0b1
 authors:
   - name: KEditAudit contributors
 license: Apache-2.0
@@ -22,5 +22,5 @@ preferred-citation:
   authors:
     - name: KEditAudit contributors
   title: KEditAudit
-  version: 0.0.0
+  version: 0.1.0b1
   year: 2026

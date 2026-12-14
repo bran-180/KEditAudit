@@ -161,3 +161,9 @@ Then add tests and implement only this issue. Run the focused tests and the full
 local quality gate. Finish with a concise diff review and any remaining risks.
 Do not add unrelated features or claim support that has not been integration-tested.
 ```
+
+### Milestone 6 release-candidate slice
+
+The branch prepares a synthetic, data-only replay, contributor workflow and CI
+matrix. See [the release-candidate guide](BETA.md) for the open release gates.
+Local replay and a CI job are not independent external reproduction.

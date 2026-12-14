@@ -1,0 +1,17 @@
+name: Reproduction report
+description: Report a completed reproduction or a mismatch.
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Commit and environment
+      description: Include the tested revision, Python version and operating system.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and result
+      description: Include the exact commands and expected versus observed results. Do not include private inputs or credentials.
+    validations:
+      required: true
